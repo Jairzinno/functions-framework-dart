@@ -78,6 +78,10 @@ Hello, World!
 
 See more [quickstarts].
 
+## Recent Updates
+
+All package dependencies and dev dependencies in the workspace (including example packages) have been updated to their latest compatible/future-proof versions supporting Dart SDK `^3.9.0`.
+
 ## Contributing changes
 
 See [`CONTRIBUTING.md`][contributing] for details on how to contribute to this
